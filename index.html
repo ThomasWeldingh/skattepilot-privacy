@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personvernerklæring — SkattePilot</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #1a1a2e;
+      background: #f4f6f9;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    header {
+      background: #1a3a5c;
+      color: #fff;
+      padding: 20px 24px;
+    }
+
+    .header-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo { font-size: 28px; }
+
+    .header-title {
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    .header-subtitle {
+      font-size: 13px;
+      color: rgba(255,255,255,0.75);
+      margin-top: 2px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: #1a3a5c;
+      margin: 32px 0 8px;
+      line-height: 1.2;
+    }
+
+    .last-updated {
+      font-size: 13px;
+      color: #718096;
+      margin-bottom: 32px;
+    }
+
+    h2 {
+      font-size: 19px;
+      font-weight: 700;
+      color: #1a3a5c;
+      margin: 32px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #e2e8f0;
+    }
+
+    p { margin-bottom: 14px; }
+
+    ul {
+      padding-left: 22px;
+      margin-bottom: 14px;
+    }
+
+    li { margin-bottom: 6px; }
+
+    .highlight-box {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-left: 4px solid #1a3a5c;
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin: 20px 0;
+      font-size: 15px;
+    }
+
+    .highlight-box strong {
+      color: #1a3a5c;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0 24px;
+      font-size: 14px;
+    }
+
+    .data-table th {
+      background: #1a3a5c;
+      color: #fff;
+      padding: 10px 14px;
+      text-align: left;
+      font-weight: 600;
+    }
+
+    .data-table td {
+      padding: 10px 14px;
+      border-bottom: 1px solid #e2e8f0;
+      vertical-align: top;
+    }
+
+    .data-table tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #dcfce7;
+      color: #166534;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 20px;
+    }
+
+    .badge-yellow {
+      background: #fef9c3;
+      color: #713f12;
+    }
+
+    a {
+      color: #2a5490;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    a:hover { color: #1a3a5c; }
+
+    footer {
+      text-align: center;
+      color: #718096;
+      font-size: 13px;
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid #e2e8f0;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="logo">🇳🇴</div>
+    <div>
+      <div class="header-title">SkattePilot</div>
+      <div class="header-subtitle">Din smarte skatteassistent</div>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+
+  <h1>Personvernerklæring</h1>
+  <p class="last-updated">Sist oppdatert: 13. mars 2026</p>
+
+  <div class="highlight-box">
+    <strong>Kort oppsummert</strong>
+    SkattePilot lagrer ingen skattedata. Data leses fra din skattemelding i nettleseren,
+    sendes direkte til Anthropics API for analyse, og slettes umiddelbart etterpå.
+    Ingen tredjepart utenom Anthropic mottar dine data.
+  </div>
+
+  <!-- ── 1. Behandlingsansvarlig ───────────────────────────────────────── -->
+  <h2>1. Behandlingsansvarlig</h2>
+  <p>
+    SkattePilot er utviklet av Thomas Johannessen.
+    For spørsmål om personvern, kontakt oss på:
+    <a href="mailto:thomas.k.johannessen@gmail.com">thomas.k.johannessen@gmail.com</a>
+  </p>
+
+  <!-- ── 2. Hvilke data behandles ─────────────────────────────────────── -->
+  <h2>2. Hvilke data behandles?</h2>
+  <p>
+    SkattePilot leser følgende typer informasjon fra skattemeldingen din på skatteetaten.no:
+  </p>
+
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>Datakategori</th>
+        <th>Eksempler</th>
+        <th>Formål</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Inntektsopplysninger</td>
+        <td>Lønn, næringsinntekt, pensjon</td>
+        <td>AI-analyse av skatteposisjon</td>
+      </tr>
+      <tr>
+        <td>Fradragsopplysninger</td>
+        <td>Renter, BSU, reisefradrag</td>
+        <td>Identifisere mulige ubrukte fradrag</td>
+      </tr>
+      <tr>
+        <td>Formues- og gjeldsopplysninger</td>
+        <td>Bankinnskudd, boligverdi, lån</td>
+        <td>Helhetlig skatteanalyse</td>
+      </tr>
+      <tr>
+        <td>Personopplysninger</td>
+        <td>Alder, kommune, sivilstand</td>
+        <td>Tilpasse fradragsanalysen</td>
+      </tr>
+      <tr>
+        <td>Anthropic API-nøkkel</td>
+        <td>Brukerens egen nøkkel (sk-ant-...)</td>
+        <td>Autentisering mot Anthropics tjeneste</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    <strong>Hva vi IKKE samler inn:</strong>
+  </p>
+  <ul>
+    <li>Fødselsnummer eller personnummer</li>
+    <li>Passord eller ID-porten-legitimasjon</li>
+    <li>Bankkontoinformasjon</li>
+    <li>Historikk fra tidligere skatteår</li>
+  </ul>
+
+  <!-- ── 3. Lagringsperiode ────────────────────────────────────────────── -->
+  <h2>3. Lagringsperiode — ingen lagring av skattedata</h2>
+  <p>
+    <strong>Skattedata lagres ikke.</strong> All skattedata eksisterer utelukkende
+    i nettleserens RAM-minne i løpet av analysesesjonen. Når du lukker fanen,
+    nettleseren eller avinstallerer utvidelsen, slettes alle data umiddelbart.
+  </p>
+
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>Data</th>
+        <th>Lagres?</th>
+        <th>Hvor</th>
+        <th>Varighet</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Skattedata</td>
+        <td><span class="badge">Nei</span></td>
+        <td>Kun RAM under analyse</td>
+        <td>Slettes ved fanelukning</td>
+      </tr>
+      <tr>
+        <td>API-nøkkel</td>
+        <td><span class="badge-yellow badge">Ja</span></td>
+        <td>chrome.storage.local (din enhet)</td>
+        <td>Til du sletter den manuelt</td>
+      </tr>
+      <tr>
+        <td>Samtykke (personvern)</td>
+        <td><span class="badge-yellow badge">Ja</span></td>
+        <td>chrome.storage.local (din enhet)</td>
+        <td>Til du avinstallerer utvidelsen</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- ── 4. Deling med tredjepart ──────────────────────────────────────── -->
+  <h2>4. Deling med tredjepart — kun Anthropic</h2>
+  <p>
+    Skattedata sendes utelukkende til <strong>Anthropic PBC</strong> (api.anthropic.com)
+    for AI-analyse. Ingen andre tredjeparter mottar dine data.
+  </p>
+
+  <h3 style="font-size:16px; margin: 16px 0 8px; color: #2d3748;">Om Anthropic og GDPR</h3>
+  <p>
+    Anthropic tilbyr en databehandleravtale (DPA) som er i samsvar med GDPR.
+    Anthropic behandler data som en databehandler på vegne av brukeren.
+    Les Anthropics personvernerklæring på
+    <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">anthropic.com/legal/privacy</a>.
+  </p>
+  <p>
+    API-nøkkelen du bruker er din egen personlige nøkkel. Data som sendes til Anthropic
+    er knyttet til din Anthropic-konto, ikke til SkattePilot eller utvikleren.
+  </p>
+  <p>
+    <strong>Viktig:</strong> Vi anbefaler at du setter Anthropics datalagringsinnstillinger
+    til å ikke lagre samtaler for trening. Dette gjøres på
+    <a href="https://console.anthropic.com/settings/privacy" target="_blank" rel="noopener">console.anthropic.com/settings/privacy</a>.
+  </p>
+
+  <!-- ── 5. Rettslig grunnlag ──────────────────────────────────────────── -->
+  <h2>5. Rettslig grunnlag for behandling</h2>
+  <p>
+    Behandling av dine personopplysninger skjer på grunnlag av:
+  </p>
+  <ul>
+    <li>
+      <strong>Samtykke (GDPR art. 6 nr. 1 bokstav a):</strong>
+      Du gir aktivt samtykke ved første gangs bruk av utvidelsen. Skattedata er
+      sensitive personopplysninger (GDPR art. 9), og vi henter inn eksplisitt samtykke
+      for behandling.
+    </li>
+    <li>
+      <strong>Berettiget interesse (GDPR art. 6 nr. 1 bokstav f):</strong>
+      Behandlingen av API-nøkkel og samtykkeregistrering er nødvendig for å
+      levere tjenesten du ber om.
+    </li>
+  </ul>
+
+  <!-- ── 6. Dine rettigheter ───────────────────────────────────────────── -->
+  <h2>6. Dine rettigheter</h2>
+  <p>
+    Under GDPR og norsk personopplysningslov (personopplysningsloven) har du rett til:
+  </p>
+  <ul>
+    <li>
+      <strong>Innsyn (art. 15):</strong> Be om innsyn i hvilke data vi behandler.
+      Merk: Vi lagrer ingen skattedata, men kan bekrefte hva som eventuelt finnes
+      i chrome.storage.local på din enhet.
+    </li>
+    <li>
+      <strong>Retting (art. 16):</strong> Korrigere eventuelle feilaktige opplysninger.
+    </li>
+    <li>
+      <strong>Sletting (art. 17):</strong> Be om sletting av data. For chrome.storage.local
+      kan du slette data ved å avinstallere utvidelsen. Skattedata lagres aldri.
+    </li>
+    <li>
+      <strong>Begrensning (art. 18):</strong> Be om begrensning av behandlingen.
+    </li>
+    <li>
+      <strong>Dataportabilitet (art. 20):</strong> Motta dine data i et strukturert format.
+    </li>
+    <li>
+      <strong>Innsigelse (art. 21):</strong> Gjøre innsigelse mot behandling basert på
+      berettiget interesse.
+    </li>
+    <li>
+      <strong>Trekke samtykke:</strong> Du kan når som helst trekke tilbake samtykket
+      ved å avinstallere utvidelsen. Dette påvirker ikke lovligheten av behandling
+      utført før tilbakekalling.
+    </li>
+  </ul>
+  <p>
+    For å utøve dine rettigheter, kontakt oss på
+    <a href="mailto:personvern@skattepilot.no">personvern@skattepilot.no</a>.
+  </p>
+  <p>
+    Du har også rett til å klage til
+    <a href="https://www.datatilsynet.no" target="_blank" rel="noopener">Datatilsynet</a>
+    dersom du mener at behandlingen av dine personopplysninger er i strid med GDPR
+    eller personopplysningsloven.
+  </p>
+
+  <!-- ── 7. Sikkerhet ──────────────────────────────────────────────────── -->
+  <h2>7. Datasikkerhet</h2>
+  <p>
+    Vi tar datasikkerhet på alvor og har implementert følgende tiltak:
+  </p>
+  <ul>
+    <li>Skattedata overføres kryptert via HTTPS/TLS til Anthropics API</li>
+    <li>Ingen skattedata lagres på server, i database eller i lokal lagring</li>
+    <li>API-nøkkelen lagres i nettleserens isolerte chrome.storage.local —
+        ikke tilgjengelig for andre nettsider</li>
+    <li>Utvidelsen har kun tilgang til skatteetaten.no (begrenset host_permissions)</li>
+    <li>Kildekoden kan inspiseres i Chrome Web Store</li>
+  </ul>
+
+  <!-- ── 8. Barn ───────────────────────────────────────────────────────── -->
+  <h2>8. Barn</h2>
+  <p>
+    SkattePilot er ikke beregnet for barn under 18 år. Skattemeldingen gjelder
+    myndige skatteytere. Vi samler ikke bevisst inn data fra mindreårige.
+  </p>
+
+  <!-- ── 9. Endringer ──────────────────────────────────────────────────── -->
+  <h2>9. Endringer i personvernerklæringen</h2>
+  <p>
+    Vi kan oppdatere denne personvernerklæringen ved behov. Vesentlige endringer
+    vil varsles i utvidelsens beskrivelse i Chrome Web Store. Vi anbefaler å
+    sjekke denne siden jevnlig. Dato for siste oppdatering er angitt øverst på siden.
+  </p>
+
+  <!-- ── 10. Kontakt ───────────────────────────────────────────────────── -->
+  <h2>10. Kontaktinformasjon</h2>
+  <p>
+    For spørsmål om personvern, bruk av data eller utøvelse av rettigheter:
+  </p>
+  <ul>
+    <li>E-post: <a href="mailto:thomas.k.johannessen@gmail.com">thomas.k.johannessen@gmail.com</a></li>
+  </ul>
+
+  <footer>
+    <p>© 2026 SkattePilot. Alle rettigheter forbeholdt.</p>
+    <p style="margin-top: 8px;">
+      SkattePilot er ikke tilknyttet Skatteetaten.
+    </p>
+  </footer>
+
+</div>
+</body>
+</html>
